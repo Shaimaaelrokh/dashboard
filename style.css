@@ -1,0 +1,283 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    background: #f5f6fa;
+}
+
+.btn {
+    padding: 8px 15px;
+    margin-right: 10px;
+    background: #2196F3;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+
+/*الشريط اللي فالجمببببب*/
+.sidebar{
+   background-color: #2196F3;
+   color: white;
+   font-weight: bold;
+   width: 280px;
+   padding: 20px;
+   display: flex;
+   flex-direction: column;
+   justify-content: flex-start;
+   height:auto;
+   min-height: 100vh;
+   gap: 12px;
+}
+.sidebar i{
+    font-size: 22px;
+}
+
+ul{
+list-style: none;
+}
+
+.logo i{
+    font-size: 40px;
+}
+.logo-text {
+    position: relative;
+    top: -10px; 
+}
+
+.menu{
+    margin-top: 25px;
+}
+.menu li{
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+.menu li i{
+    padding-right: 15px;
+}
+
+
+.menu-bottom {
+    margin-top: 20px; 
+}
+.menu-bottom li{
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+.menu-bottom li i{
+    padding-right: 15px;
+}
+
+/*السيرش*/
+
+.main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.top{
+    background: white;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 0px 30px;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+    height: 150px;
+    position: relative;
+}
+
+.search{
+    padding-left: 20px;
+    display: flex;
+    gap: 20px;
+}
+.search i{
+    top: 5px;
+    font-size: 20px;
+}
+.search input{
+  border-radius: 50px;
+  padding: 10px;
+  width: 700px;
+  height:28px ;
+  background-color: rgb(226, 226, 226);
+  border-style: none;
+}
+
+.user-info{
+    position: relative;
+    margin-right: -500px;
+    display: flex;
+    gap: 30px;
+}
+.user-info p{
+    position: relative;
+    top: 13px;
+    font-weight: bold;
+}
+.user-info img{
+    width: 40px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.user-info i{
+    position: relative;
+    top: 9px;
+    font-size: 20px;
+}
+.actions{
+    position: relative;
+    padding: 15px 20px;
+    top: -30px;
+    right: -30px;
+}
+.btn{
+    position: relative;
+    top: 100px;
+    font-size: 15px;
+    color: white;
+    background-color: #2196F3;
+    border-style: none;
+    padding: 10px 25px 10px 25px;
+    border-radius: 50px;
+    justify-content: space-between;
+    cursor: pointer;
+    margin-right: 30px;
+}
+
+.cont{
+    display: flex;
+    margin-left: 20px;
+}
+.ss{
+    flex-wrap: nowrap;
+    top: 20px;
+    margin-left: 17px;
+}
+
+.ss p{
+    font-weight: bold;
+}
+.image img{
+   height: 70px;
+   width: 70px;
+   border-radius: 50%;
+   object-fit: cover;
+}
+
+/*الباااااقي*/
+.content {
+    display: grid;
+    grid-template-columns: 2fr 2fr;
+    padding: 15px;
+    gap: 20px;
+}
+
+.projects h3 {
+    margin-bottom: 10px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.card {
+    background: white;
+    padding: 30px 10px 70px 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+.card{
+    border-left: 5px solid orange;
+}
+
+.card h4 {
+    margin-bottom: 5px;
+}
+
+.icons {
+    margin-top: 10px;
+    font-size: 23px;
+    display: flex;
+    gap: 15px;
+    color: gray;
+    cursor: pointer;
+    position: absolute;
+    top: 120px;
+    left: 180px
+}
+
+
+.right > div {
+    background: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    margin: auto;
+} 
+
+
+
+.hh{
+    position:relative;
+}
+.hh img{
+    width: 40px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.hh p{
+    position: absolute;
+    bottom: 25px;
+    left: 50px;
+    font-size: 12px;
+    font-weight: bold;
+}
+.bb{
+    position: absolute;
+    color: gray;
+    top: 20px;
+}
+.vv{
+    color: gray;
+}
+.mm{
+    font-size: 15px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+}
+
+.cc{
+    position: absolute;
+    right: 487px;
+}
+.announcements{
+    position: absolute;
+    top: 190px;
+    width: 300px;
+}
+.trending{
+    position: absolute;
+    bottom: 20px;
+     width: 200px;
+}
+.h4{
+    position: absolute;
+    bottom: 230px;
+    right: 545px;
+}
